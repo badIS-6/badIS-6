@@ -1,16 +1,25 @@
-## Hi there 👋
+# Badis Zammouri
 
-<!--
-**badIS-6/badIS-6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/badisz374/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/badIS-6">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="mailto:badiszammouri2007@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
-Here are some ideas to get you started:
+**Programming**  
+- R · Python · SQL · C++ · JavaScript · Java · C++ · VBA · Bash · Julia · HTML · CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Applications**
+- Food Security · Water Intelligence · Climate · Environmental Data Science · Environmental Impact Assessment · Agricultural Systems · Coastal and Marine Ecosystems
+
+**Technologies**  
+- QGIS · ArcGIS · Google Earth Engine · Machine Learning · GeoAI · AI · Earth Observation · Geospatial Analysis · Excel · Remote Sensing · Geoserver
+
+---
+###### © Badis Zammouri. All rights reserved.
